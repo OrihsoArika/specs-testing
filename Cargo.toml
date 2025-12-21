@@ -1,0 +1,8 @@
+[package]
+name = "legion-ecs-test"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+macroquad = "0.4.14"
+specs = { version = "0.20.0", features = ["derive", "specs-derive", "serde", "uuid", "uuid_entity"] }
